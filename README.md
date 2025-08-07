@@ -15,7 +15,7 @@
 
 ## 📸 Vista previa
 
-![Captura de pantalla](./assets/images/captura.png)
+![Captura de pantalla](./assets/images/captura.jpg)
 
 ## 🚀 Demo
 Prueba la app aquí 👉 [https://tu-nombre.netlify.app](https://tu-nombre.netlify.app)
@@ -39,7 +39,7 @@ foodscore-ai/
 
 
 ## 🛠️ Créditos
-API: [Edamam Nutrition API](https://developer.edamam.com/)
+API: [Nutritionixnu](https://www.nutritionix.com/business/api)
 Diseño: Hecho por [Ing.Alejandro González Salcedo](https://www.linkedin.com/in/glezdev/)
 
 ## 📄 Licencia
