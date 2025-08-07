@@ -1,0 +1,96 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f5f7fa;
+  margin: 0;
+  padding: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.container {
+  text-align: center;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 400px;
+  box-sizing: border-box;
+}
+
+/* TÍTULO */
+h1 {
+  color: #00c897;
+  font-size: 2rem;
+}
+
+/* INPUT */
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 1rem;
+  border: 2px solid #00c897;
+  border-radius: 10px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+/* BOTÓN */
+button {
+  background: #00c897;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 1rem;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+  width: 100%;
+  font-size: 1rem;
+}
+
+button:hover {
+  background: #019d79;
+}
+
+/* TARJETA */
+.card {
+  background: #fffcf5;
+  margin-top: 2rem;
+  padding: 1rem;
+  border-radius: 15px;
+  text-align: left;
+  border-left: 8px solid #00c897;
+  word-wrap: break-word;
+  font-size: 1rem;
+}
+
+.oculto {
+  display: none;
+}
+
+/* 🌐 RESPONSIVE ADAPTACIÓN */
+@media screen and (max-width: 480px) {
+  .container {
+    border-radius: 0;
+    padding: 1rem;
+    box-shadow: none;
+    height: 100%;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  input, button {
+    font-size: 1rem;
+  }
+
+  .card {
+    font-size: 0.95rem;
+  }
+}
